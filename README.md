@@ -1,4 +1,22 @@
-**Interactive learning tools** and **certification exam preparation apps** for Data Science, Python, Cloud, and AI. Focus on making technical concepts click through hands-on practice, visualization, and gamification.
+**Interactive learning tools** and **certification exam preparation apps** for Data Science, Python, Cloud, Linux, and AI. Focus on making technical concepts click through hands-on practice, visualization, and gamification.
+
+---
+
+# 🧪 Interactive Educational Apps
+
+Hands-on applications for exploring data science, statistics, and generative AI beyond static slides and textbooks:
+
+### 📊 [StatLab101 ↗](https://mhoffmann-wbs.github.io/StatLab101/)
+An interactive statistics lab for building intuition around foundational statistical concepts, distributions, and hypothesis testing.  
+<sub>[View repository](https://github.com/mhoffmann-wbs/StatLab101)</sub>
+
+### 🧩 [DataScienceEscapeRooms ↗](https://mhoffmann-wbs.github.io/DataScienceEscapeRooms/)
+Gamified, puzzle-driven escape rooms where learners apply data science and analytical problem-solving skills to unlock each stage.  
+<sub>[View repository](https://github.com/mhoffmann-wbs/DataScienceEscapeRooms)</sub>
+
+### 🤖 [RAG Explorer ↗](https://mhoffmann-wbs.github.io/RAG_Explorer/)
+A fully simulated walkthrough of a retrieval-augmented generation (RAG) chatbot. Switch pipeline components on and off, ask a question, and watch the data flow from retrieval and reranking to the final answer.  
+<sub>[View repository](https://github.com/mhoffmann-wbs/RAG_Explorer)</sub>
 
 ---
 
@@ -10,22 +28,11 @@ Interactive web apps designed to help learners build confidence and prepare for 
 | :--- | :--- | :--- |
 | [**PCEP_prep ↗**](https://mhoffmann-wbs.github.io/PCEP_prep/)<br><sub>([repo](https://github.com/mhoffmann-wbs/PCEP_prep))</sub> | [**PCEP™** — Certified Entry-Level Python Programmer ↗](https://pythoninstitute.org/pcep) | Core Python syntax, data types, control flow & functions |
 | [**Tableau-DF_prep ↗**](https://mhoffmann-wbs.github.io/Tableau-DF_prep/)<br><sub>([repo](https://github.com/mhoffmann-wbs/Tableau-DF_prep))</sub> | [**Salesforce Certified Tableau Desktop Foundations ↗**](https://trailheadacademy.salesforce.com/certificate/exam-tableau-desktop-found---Analytics-101) | Data connections, visual analytics, calculations & dashboards |
-| [**AIF-C01_prep ↗**](https://mhoffmann-wbs.github.io/AIF-C01_prep/)<br><sub>([repo](https://github.com/mhoffmann-wbs/AIF-C01_prep))</sub> | [**AWS Certified AI Practitioner (AIF-C01) ↗**](https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01) | AI/ML fundamentals, generative AI & AWS AI services |
+| [**DP-900_prep ↗**](https://mhoffmann-wbs.github.io/DP-900_prep/)<br><sub>([repo](https://github.com/mhoffmann-wbs/DP-900_prep))</sub> | [**Microsoft Certified: Azure Data Fundamentals (DP-900) ↗**](https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/) | Core data concepts, relational & non-relational data, analytics on Azure |
 | [**CCDV-F_prep ↗**](https://mhoffmann-wbs.github.io/CCDV-F_prep/)<br><sub>([repo](https://github.com/mhoffmann-wbs/CCDV-F_prep))</sub> | [**Claude Certified Developer – Foundations (CCDV-F) ↗**](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) | Claude API, prompt engineering, agents & workflows |
-
----
-
-# 🧪 Interactive Educational Apps
-
-Hands-on applications for exploring data science and statistics beyond static slides and textbooks:
-
-### 📊 [StatLab101 ↗](https://mhoffmann-wbs.github.io/StatLab101/)
-An interactive statistics lab for building intuition around foundational statistical concepts, distributions, and hypothesis testing.  
-<sub>[View repository](https://github.com/mhoffmann-wbs/StatLab101)</sub>
-
-### 🧩 [DataScienceEscapeRooms ↗](https://mhoffmann-wbs.github.io/DataScienceEscapeRooms/)
-Gamified, puzzle-driven escape rooms where learners apply data science and analytical problem-solving skills to unlock each stage.  
-<sub>[View repository](https://github.com/mhoffmann-wbs/DataScienceEscapeRooms)</sub>
+| [**CLF-C02_prep ↗**](https://mhoffmann-wbs.github.io/CLF-C02_prep/)<br><sub>([repo](https://github.com/mhoffmann-wbs/CLF-C02_prep))</sub> | [**AWS Certified Cloud Practitioner (CLF-C02) ↗**](https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html) | Cloud concepts, security, AWS core services & billing |
+| [**AIF-C01_prep ↗**](https://mhoffmann-wbs.github.io/AIF-C01_prep/)<br><sub>([repo](https://github.com/mhoffmann-wbs/AIF-C01_prep))</sub> | [**AWS Certified AI Practitioner (AIF-C01) ↗**](https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01) | AI/ML fundamentals, generative AI & AWS AI services |
+| [**LE-010_prep ↗**](https://mhoffmann-wbs.github.io/LE-010_prep/)<br><sub>([repo](https://github.com/mhoffmann-wbs/LE-010_prep))</sub> | [**LPI Linux Essentials (010-200) ↗**](https://www.lpi.org/our-certifications/linux-essentials-overview/) | Linux basics, command line, files & permissions, with a real Linux terminal in the browser |
 
 ---
 
