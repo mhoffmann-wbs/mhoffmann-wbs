@@ -20,6 +20,10 @@ Gamified, puzzle-driven escape rooms where learners apply data science and analy
 A fully simulated walkthrough of a retrieval-augmented generation (RAG) chatbot. Switch pipeline components on and off, ask a question, and watch the data flow from retrieval and reranking to the final answer.  
 <sub>[View repository](https://github.com/mhoffmann-wbs/RAG_Explorer)</sub>
 
+### 🚀 [MLOps Explorer ↗](https://mhoffmann-wbs.github.io/MLOps_Explorer/)
+A fully simulated playground for git, GitHub (remotes, forks, pull requests, code review), pytest and ruff, GitHub Actions, Docker and a complete CI/CD pipeline. Type real commands, edit project files, and watch the commit graph, pull requests, workflow runs and Docker images react.  
+<sub>[View repository](https://github.com/mhoffmann-wbs/MLOps_Explorer)</sub>
+
 ---
 
 # 🎯 Exam Preparation Apps
