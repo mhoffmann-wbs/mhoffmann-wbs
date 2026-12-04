@@ -1,5 +1,7 @@
 **Interactive learning tools** and **certification exam preparation apps** for Data Science, Python, Cloud, Linux, and AI. Focus on making technical concepts click through hands-on practice, visualization, and gamification.
 
+🌐 **All projects in one place:** [mhoffmann-wbs.github.io ↗](https://mhoffmann-wbs.github.io/)
+
 ---
 
 # 🧪 Interactive Educational Apps
