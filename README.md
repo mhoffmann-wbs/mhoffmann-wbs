@@ -47,13 +47,13 @@ Interactive web apps designed to help learners build confidence and prepare for 
 
 Used alongside teaching in class:
 
-### ⚖️ [RAG Evaluation Flow ↗](https://mhoffmann-wbs.github.io/rag-eval-flow/)
-Step through how a retrieval-augmented generation system is evaluated, from test questions through the system under test to an LLM judge and the final scores.  
-<sub>[View source](https://github.com/mhoffmann-wbs/mhoffmann-wbs.github.io/tree/main/rag-eval-flow)</sub>
-
 ### 🏋️ [PracticeHub ↗](https://mhoffmann-wbs.github.io/PracticeHub/)
 A practice platform for classes: self-paced, timed and live quizzes with game modes, flashcards with spaced repetition, SQL and Python warmups in the browser, assignments, and an instructor dashboard.  
 <sub>[View repository](https://github.com/mhoffmann-wbs/PracticeHub)</sub>
+
+### ⚖️ [RAG Evaluation Flow ↗](https://mhoffmann-wbs.github.io/rag-eval-flow/)
+Step through how a retrieval-augmented generation system is evaluated, from test questions through the system under test to an LLM judge and the final scores.  
+<sub>[View source](https://github.com/mhoffmann-wbs/mhoffmann-wbs.github.io/tree/main/rag-eval-flow)</sub>
 
 ---
 
