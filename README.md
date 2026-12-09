@@ -38,7 +38,22 @@ Interactive web apps designed to help learners build confidence and prepare for 
 | [**CCDV-F_prep ↗**](https://mhoffmann-wbs.github.io/CCDV-F_prep/)<br><sub>([repo](https://github.com/mhoffmann-wbs/CCDV-F_prep))</sub> | [**Claude Certified Developer – Foundations (CCDV-F) ↗**](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) | Claude API, prompt engineering, agents & workflows |
 | [**CLF-C02_prep ↗**](https://mhoffmann-wbs.github.io/CLF-C02_prep/)<br><sub>([repo](https://github.com/mhoffmann-wbs/CLF-C02_prep))</sub> | [**AWS Certified Cloud Practitioner (CLF-C02) ↗**](https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html) | Cloud concepts, security, AWS core services & billing |
 | [**AIF-C01_prep ↗**](https://mhoffmann-wbs.github.io/AIF-C01_prep/)<br><sub>([repo](https://github.com/mhoffmann-wbs/AIF-C01_prep))</sub> | [**AWS Certified AI Practitioner (AIF-C01) ↗**](https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01) | AI/ML fundamentals, generative AI & AWS AI services |
+| [**SAA-C03_prep ↗**](https://mhoffmann-wbs.github.io/SAA-C03_prep/)<br><sub>([repo](https://github.com/mhoffmann-wbs/SAA-C03_prep))</sub> | [**AWS Certified Solutions Architect – Associate (SAA-C03) ↗**](https://aws.amazon.com/certification/certified-solutions-architect-associate/) | Resilient, high-performing, secure & cost-optimized architectures on AWS |
 | [**LE-010_prep ↗**](https://mhoffmann-wbs.github.io/LE-010_prep/)<br><sub>([repo](https://github.com/mhoffmann-wbs/LE-010_prep))</sub> | [**LPI Linux Essentials (010-200) ↗**](https://www.lpi.org/our-certifications/linux-essentials-overview/) | Linux basics, command line, files & permissions, with a real Linux terminal in the browser |
+
+---
+
+# 🏫 Classroom Tools
+
+Used alongside teaching in class:
+
+### ⚖️ [RAG Evaluation Flow ↗](https://mhoffmann-wbs.github.io/rag-eval-flow/)
+Step through how a retrieval-augmented generation system is evaluated, from test questions through the system under test to an LLM judge and the final scores.  
+<sub>[View source](https://github.com/mhoffmann-wbs/mhoffmann-wbs.github.io/tree/main/rag-eval-flow)</sub>
+
+### 🏋️ [PracticeHub ↗](https://mhoffmann-wbs.github.io/PracticeHub/)
+A practice platform for classes: self-paced, timed and live quizzes with game modes, flashcards with spaced repetition, SQL and Python warmups in the browser, assignments, and an instructor dashboard.  
+<sub>[View repository](https://github.com/mhoffmann-wbs/PracticeHub)</sub>
 
 ---
 
