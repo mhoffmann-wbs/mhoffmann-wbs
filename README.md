@@ -12,6 +12,10 @@ Hands-on applications for exploring data science, statistics, and generative AI 
 An interactive statistics lab for building intuition around foundational statistical concepts, distributions, and hypothesis testing.  
 <sub>[View repository](https://github.com/mhoffmann-wbs/StatLab101)</sub>
 
+### 🗃️ [SQLLab101 ↗](https://mhoffmann-wbs.github.io/SQLLab101/)
+An interactive SQL lab for beginners (English and German). Watch each query run step by step as rows are filtered, joined, grouped and sorted, then run real SQL in the browser and switch between PostgreSQL, SQLite and MySQL to see where they differ. Missions and a free sandbox for practice.  
+<sub>[View repository](https://github.com/mhoffmann-wbs/SQLLab101)</sub>
+
 ### 🧩 [DataScienceEscapeRooms ↗](https://mhoffmann-wbs.github.io/DataScienceEscapeRooms/)
 Gamified, puzzle-driven escape rooms where learners apply data science and analytical problem-solving skills to unlock each stage.  
 <sub>[View repository](https://github.com/mhoffmann-wbs/DataScienceEscapeRooms)</sub>
