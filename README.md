@@ -16,6 +16,10 @@ An interactive statistics lab for building intuition around foundational statist
 An interactive SQL lab for beginners (English and German). Watch each query run step by step as rows are filtered, joined, grouped and sorted, then run real SQL in the browser and switch between PostgreSQL, SQLite and MySQL to see where they differ. Missions and a free sandbox for practice.  
 <sub>[View repository](https://github.com/mhoffmann-wbs/SQLLab101)</sub>
 
+### 🔄 [ETLLab101 ↗](https://mhoffmann-wbs.github.io/ETLLab101/)
+An interactive ETL lab (English and German). Step through extract, transform, load, data quality and operations on a real pipeline that scrapes NFL team data from Wikipedia snapshots, then build the whole pipeline in the Pipeline Explorer and run it over several days while the sources change.  
+<sub>[View repository](https://github.com/mhoffmann-wbs/ETLLab101)</sub>
+
 ### 🧩 [DataScienceEscapeRooms ↗](https://mhoffmann-wbs.github.io/DataScienceEscapeRooms/)
 Gamified, puzzle-driven escape rooms where learners apply data science and analytical problem-solving skills to unlock each stage.  
 <sub>[View repository](https://github.com/mhoffmann-wbs/DataScienceEscapeRooms)</sub>
