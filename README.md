@@ -32,10 +32,6 @@ An interactive machine learning overview (English and German): features, regress
 An interactive Prophet forecasting playground on 15 years of daily Google search interest for "NFL". Switch trend changepoints, seasonality, events, holidays and a regressor on and off and watch the forecast and its validation error change.  
 <sub>[View repository](https://github.com/mhoffmann-wbs/Prophet_Explorer)</sub>
 
-### 🧩 [DataScienceEscapeRooms ↗](https://mhoffmann-wbs.github.io/DataScienceEscapeRooms/)
-Gamified, puzzle-driven escape rooms where learners apply data science and analytical problem-solving skills to unlock each stage.  
-<sub>[View repository](https://github.com/mhoffmann-wbs/DataScienceEscapeRooms)</sub>
-
 ### 🤖 [RAG Explorer ↗](https://mhoffmann-wbs.github.io/RAG_Explorer/)
 A fully simulated walkthrough of a retrieval-augmented generation (RAG) chatbot. Switch pipeline components on and off, ask a question, and watch the data flow from retrieval and reranking to the final answer.  
 <sub>[View repository](https://github.com/mhoffmann-wbs/RAG_Explorer)</sub>
@@ -43,6 +39,10 @@ A fully simulated walkthrough of a retrieval-augmented generation (RAG) chatbot.
 ### 🚀 [MLOps Explorer ↗](https://mhoffmann-wbs.github.io/MLOps_Explorer/)
 A fully simulated playground for git, GitHub (remotes, forks, pull requests, code review), pytest and ruff, GitHub Actions, Docker and a complete CI/CD pipeline. Type real commands, edit project files, and watch the commit graph, pull requests, workflow runs and Docker images react.  
 <sub>[View repository](https://github.com/mhoffmann-wbs/MLOps_Explorer)</sub>
+
+### 🧩 [DataScienceEscapeRooms ↗](https://mhoffmann-wbs.github.io/DataScienceEscapeRooms/)
+Gamified, puzzle-driven escape rooms where learners apply data science and analytical problem-solving skills to unlock each stage.  
+<sub>[View repository](https://github.com/mhoffmann-wbs/DataScienceEscapeRooms)</sub>
 
 ---
 
